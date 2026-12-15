@@ -57,6 +57,12 @@ activities = {
         "max_participants": 18,
         "participants": ["isabella@mergington.edu", "ethan@mergington.edu"]
     },
+    "Art Workshop": {
+        "description": "Create projects using painting, drawing, and mixed media",
+        "schedule": "Thursdays, 3:30 PM - 5:00 PM",
+        "max_participants": 16,
+        "participants": ["lily@mergington.edu", "ethan@mergington.edu"]
+    },
     "Art Club": {
         "description": "Create artwork using painting, drawing, and mixed media",
         "schedule": "Mondays, 3:30 PM - 5:00 PM",
